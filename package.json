@@ -1,0 +1,31 @@
+{
+  "name": "typescript-core-detector",
+  "version": "1.0.0",
+  "description": "TypeScript implementation for detecting multiple cores using PAPI",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "bun dist/index.js",
+    "dev": "bun run src/index.ts",
+    "generate:descriptors": "papi generate"
+  },
+  "keywords": [
+    "polkadot",
+    "coretime",
+    "papi",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@polkadot/api": "^14.3.1",
+    "@polkadot/types": "^14.3.1",
+    "@polkadot-api/substrate-bindings": "^0.9.3"
+  },
+  "devDependencies": {
+    "@polkadot-api/cli": "^0.14.2",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}

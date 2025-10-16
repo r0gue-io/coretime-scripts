@@ -1,0 +1,10 @@
+{
+  "entries": {
+    "paseo": {
+      "chain": "wss://rpc.ibp.network/paseo"
+    },
+    "coretime": {
+      "chain": "wss://sys.ibp.network/coretime-paseo"
+    }
+  }
+}
